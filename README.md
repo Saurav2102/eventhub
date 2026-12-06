@@ -2,9 +2,9 @@
 
 A MERN full-stack platform where organizers publish events and attendees discover them, book tickets, and manage bookings.
 
-**Live app:** `<add your deployed frontend URL>`  
-**API:** `<add your deployed backend URL>/api/health`  
-**GitHub:** `<add your repository URL>`
+**Live app:** https://eventhub-eight-eta.vercel.app  
+**API:** https://eventhub-b2ci.onrender.com/api/health  
+**GitHub:** https://github.com/Saurav2102/eventhub
 
 **Demo logins (after `npm run seed`):** organizer `organizer@eventhub.app` / `demo123` · attendee `user@eventhub.app` / `demo123`
 
